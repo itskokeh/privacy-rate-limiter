@@ -1,0 +1,15 @@
+src/
+tsconfig.json
+node_modules/
+*.log
+.DS_Store
+.env
+.editorconfig
+.gitignore
+.npmrc
+.prettierrc
+.eslintrc
+.vscode/
+coverage/
+dist/test/
+*.tsbuildinfo

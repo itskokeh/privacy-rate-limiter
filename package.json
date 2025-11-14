@@ -1,0 +1,24 @@
+{
+  "name": "privacy-rate-limiter",
+  "version": "0.0.1",
+  "description": "Rate limiting that protects your application without stalking your users",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "rate-limiting",
+    "privacy",
+    "security",
+    "gdpr",
+    "ccpa"
+  ],
+  "author": "Kokeh",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
